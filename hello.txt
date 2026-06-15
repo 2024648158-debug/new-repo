@@ -1,0 +1,8 @@
+Hello, GitHub! 👋
+
+This is my first file uploaded to my repository.
+
+Name: My Project
+Date: June 2026
+
+- File 1: hello.txt ✅
